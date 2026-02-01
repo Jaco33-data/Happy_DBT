@@ -4,7 +4,15 @@ models:
     - name: stg_orders
       columns:
         - name: order_id
+          tests:
+            - not_null
+            - unique
         - name: customer_id
+          tests:
+            - not_null
+            - relationships:
+                to: ref('stg_customers')
+                field: customer_id
         - name: ordered_at
         - name: store_id
         - name: subtotal
