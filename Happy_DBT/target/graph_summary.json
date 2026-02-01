@@ -1,0 +1,1 @@
+{"_invocation_id": "6ffc881b-3246-4b44-9f67-3226c4b5ac46", "linked": {"0": {"name": "source.Happy_DBT.my_dbt_db.raw_customers", "type": "source", "succ": [3]}, "1": {"name": "source.Happy_DBT.my_dbt_db.raw_orders", "type": "source", "succ": [2]}, "2": {"name": "model.Happy_DBT.stg_orders", "type": "model"}, "3": {"name": "model.Happy_DBT.stg_customers", "type": "model"}}}
